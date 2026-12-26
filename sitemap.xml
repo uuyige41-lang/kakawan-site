@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- 发布到 GitHub Pages 后，请将下方示例网址替换为实际首页网址 -->
+  <url>
+    <loc>https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

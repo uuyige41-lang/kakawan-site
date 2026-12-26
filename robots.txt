@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 发布到 GitHub Pages 后，请将下面的示例地址替换为你实际的网站地址
+Sitemap: https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY/sitemap.xml
